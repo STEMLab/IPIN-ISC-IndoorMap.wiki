@@ -1,0 +1,5 @@
+- IndoorGML
+- KML
+- OpenStreetMap Indoor
+- IFC
+- IEEE/RAS, ISO/TC205, ISO/TC211
