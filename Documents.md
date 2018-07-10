@@ -1,1 +1,3 @@
-by laws
+- [bylaws]
+
+- [members]
