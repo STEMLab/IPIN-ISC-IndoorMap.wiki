@@ -1,1 +1,1 @@
-[test ](files/presentations/3DINV.pptx)
+[3DINV.pptx](https://github.com/STEMLab/IPIN-ISC-IndoorMap/files/2179098/3DINV.pptx)
