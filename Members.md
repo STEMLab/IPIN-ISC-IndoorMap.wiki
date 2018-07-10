@@ -5,6 +5,6 @@ Members (July 10, 2018)
 - Antoni Perez Navarro, Univ. Oberta de Catalunya, Spain
 - Christos Laoudias, University of Cyprus, Cyprus
 - Giuseppe Conti, Nively, France
-- Ryan Yoo, ETRI, South Korea (Jae-Jun Yoo?)
 - Joaquín Torres Sospedra, Univ. Jaume I, Spain
-- Ki-Joune Li, Pusan National Univ. South Korea
+- Ki-Joune Li, Pusan National Univ. South Korea (chair)
+- Ryan Mease, Fatasmo, USA (joined on July 10, 2018)
